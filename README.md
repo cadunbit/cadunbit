@@ -1,4 +1,4 @@
-# Carlos Eduardo Nascimento
+# Carlos Eduardo
 
 Engenheiro de Processos com foco em dados, no Rio de Janeiro.
 Aqui, cada projeto começa pelo fluxo que ele executa.
